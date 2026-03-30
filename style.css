@@ -1,0 +1,77 @@
+/* Light Theme (default) */
+body {
+  background: linear-gradient(135deg, #cfd9ff, #e2ebf0);
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+/* Dark Theme */
+body.dark {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+}
+
+body.dark .card {
+  background: rgba(0,0,0,0.6);
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Buttons */
+.btn-warning {
+  background: #4facfe;
+  border: none;
+}
+.btn-warning:hover {
+  background: #00c6ff;
+}
+
+.btn-info {
+  background: #43e97b;
+  border: none;
+}
+.btn-info:hover {
+  background: #38f9d7;
+}
+
+.btn-dark {
+  background: #333;
+}
+
+/* Input fields */
+.form-control {
+  border-radius: 10px;
+}
+
+/* Favorites images */
+#favorites img {
+  border-radius: 10px;
+  margin: 5px;
+}
+
+/* Loader */
+.spinner-border {
+  color: #4facfe;
+}
+
+/* Favorite icon */
+.fav-btn {
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.2s;
+}
+
+.fav-btn:hover {
+  transform: scale(1.3);
+}
